@@ -8,6 +8,8 @@ import Components from "./pages/Components";
 import JSX from "./pages/JSX";
 // import ReactIntro from "./pages/ReactIntro";
 import NotFound from "./pages/NotFound";
+import Hooks from "./pages/Hooks";
+import Forms from "./pages/Forms";
 
 function App() {
   return (
@@ -20,6 +22,11 @@ function App() {
           <Route path="/jsx" element={<JSX />} />
           <Route path="/components" element={<Components />} />
           <Route path="/props" element={<Props />} />
+          <Route path="/hooks" element={<Hooks />} />
+          <Route path="/forms" element={ <Forms />} />
+
+
+
           <Route path="*" element={<NotFound />} />
         </Routes>
       </div>
