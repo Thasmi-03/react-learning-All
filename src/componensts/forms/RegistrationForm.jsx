@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import "../../styles/RegistrationForm.css";
 
-function StudentForm() {
-  const defaultValue = {
+function RegistrationForm() {
+  const defaultValues = {
     fullName: "",
     age: "",
     email: "",
@@ -20,47 +20,51 @@ function StudentForm() {
     "Maldives",
     "Singapore",
   ];
+
   const skillsList = ["HTML", "CSS", "JS", "React", "Node.js"];
 
-  const [formData, setFormData] = useState(defaultValue);
+  const [formData, setFormData] = useState(defaultValues);
 
+  
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
 
     if (type === "checkbox") {
-      // checkbox group (skills)
       const nextSkills = checked
         ? [...formData.skills, value]
-        : formData.skills.filter((s) => s !== value);
-      setFormData((prev) => ({ ...prev, skills: nextSkills }));
+        : formData.skills.filter((skill) => skill !== value);
+      setFormData({ ...formData, skills: nextSkills });
     } else if (type === "radio") {
-      setFormData((prev) => ({ ...prev, [name]: value }));
+      setFormData({ ...formData, [name]: value });
     } else {
-      setFormData((prev) => ({ ...prev, [name]: value }));
+      setFormData({ ...formData, [name]: value });
     }
   };
 
+  
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log("Form Data:", JSON.stringify(formData, null, 2));
-    alert("Form submitted successfully! Check console for JSONdata.");
-    setFormData(defaultValue);
+    console.log("Submitted Data:", formData); 
+    alert("Form submitted successfully! Check console for JSON data.");
+    setFormData(defaultValues); 
   };
 
   return (
-    <div className="form-container">
+    <div className="form">
       <form onSubmit={handleSubmit}>
         <h1>Registration Form</h1>
 
         <label htmlFor="fullName">Full Name</label>
         <br />
-        <input placeholder="Enter your name"
-          id="fullName"
-          type="text"
-          name="fullName"
-          value={formData.fullName }
-          onChange={handleChange}
-        />
+       <input
+  placeholder="Enter your name"
+  id="fullName"
+  type="text"
+  name="fullName"
+  value={formData.fullName}
+  onChange={handleChange}
+/>
+
         <br /><br />
 
         <label htmlFor="age">Age</label>
@@ -169,7 +173,9 @@ function StudentForm() {
         <button type="submit">Register</button>
       </form>
     </div>
+
+    
   );
 }
 
-export default StudentForm;
+export default RegistrationForm;

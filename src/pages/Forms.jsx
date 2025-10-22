@@ -5,7 +5,7 @@ function Forms() {
   return (
     <div>
     {/* <StudentForm/> */}
-<RegistrationForm />
+        <RegistrationForm />
     </div>
   )
 }
