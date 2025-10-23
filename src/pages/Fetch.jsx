@@ -20,20 +20,35 @@ function Fetch() {
 
 
   return (
-    <>
-    <div>
+    <table border={1} cellPadding={0} cellSpacing={0}>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>EMAIL</th>
+                <th>PHONE</th>
+                <th>WEBSITE</th>
+            </tr>
+        </thead>
+    
+<tbody>
         { users.map((user )=>(
+            
+<tr key={user.id}>
+    <td>{user.id}</td>
+    <td>{user.name}</td>
+    <td>{user.email}</td>
+    <td>{user.phone}</td>
+    <td>{user.website}</td>
+</tr>
 
-           <>
-           <h1> {user.name}</h1>
-           <h1> {user.email}</h1>
-           <h1> {user.phone}</h1>
-
-
-           </> 
         ))}
-    </div>
-    </>
+
+</tbody>
+           
+    
+    </table>
+    
   )
 }
 export default Fetch
