@@ -1,39 +1,37 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+
 function UseEffect() {
-  const [count, setCount] = useState(0);
-  const [age, setAge] = useState(27);
+ const [age, setAge] = useState(27);
+
+ const setLog =() => {
+  console.info ("word is logging...")
+ };
+  useEffect(setLog);
+
   function increase() {
-    setCount(count + 1);
-  }
-  function decrease() {
-    setCount(count - 1);
-  }
-  function increaseAge() {
     setAge(age + 1);
   }
   return (
     <div>
-      <h1>Use Effect</h1>
-      <div>
-        <button onClick={increase}> + </button>
-        <br />
-        <button>{count}</button>
-        <br />
-        <button onClick={decrease}> - </button>
-      </div>
-      <div>
-        <h1>Age:{age}</h1>
-        <button onClick={increaseAge}> + </button>
-        <br />
-        <input type="text" name="text" id="text" value={age} />
-      </div>
+      <h2>Age: {age}</h2>
+      <button style={style.btn} onClick={increase}>
+        Increase by 1
+      </button>
+      <br />
+      <input type="text" name="" id="" value={age}/>
+
+      <hr />
     </div>
   );
 }
+
+const style = {
+  btn: {
+    backgroundColor: "#ccc",
+    padding: "10px",
+    borderRadius: "10px",
+    cursork: "pointer",
+  },
+};
+
 export default UseEffect;
-
-
-
-
-
-

@@ -1,11 +1,11 @@
 import React from 'react'
-import UseEffect from '../componensts/Hooks/UseEffect'
 import UseState from '../componensts/Hooks/UseState'
+import UseEffect from '../componensts/Hooks/UseEffect'
 
 function Hooks() {
   return (
     <>
-    <UseState/>
+    {/* <UseState/> */}
     <hr />
 
     <UseEffect/>
