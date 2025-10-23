@@ -50,11 +50,12 @@ function RegistrationForm() {
   };
 
   return (
-    <div className="form">
+     <div className="form-container">
+     
       <form onSubmit={handleSubmit}>
-        <h1>Registration Form</h1>
+         <h1>Registration Form</h1>
 
-        <label htmlFor="fullName">Full Name</label>
+        <label id="fullName">Full Name</label>
         <br />
        <input
   placeholder="Enter your name"
@@ -67,7 +68,7 @@ function RegistrationForm() {
 
         <br /><br />
 
-        <label htmlFor="age">Age</label>
+        <label id="age">Age</label>
         <br />
         <input placeholder="Enter your age"
           id="age"
@@ -78,7 +79,7 @@ function RegistrationForm() {
         />
         <br /><br />
 
-        <label htmlFor="email">Email</label>
+        <label id="email">Email</label>
         <br />
         <input placeholder="Enter your email"
           id="email"
@@ -89,7 +90,7 @@ function RegistrationForm() {
         />
         <br /><br />
 
-        <label htmlFor="password">Password</label>
+        <label id="password">Password</label>
         <br />
         <input placeholder="Enter your password"
           id="password"
@@ -99,10 +100,10 @@ function RegistrationForm() {
           onChange={handleChange}
         />
         <br /><br />
-        <label>Gender</label>
+        <label >Gender</label>
         <br />
         <div>
-          <label>
+          <label className="gender">
             <input
               type="radio"
               name="gender"
@@ -112,7 +113,7 @@ function RegistrationForm() {
             />
             Male
           </label>
-          <label>
+          <label className="gender">
             <input
               type="radio"
               name="gender"
@@ -124,7 +125,7 @@ function RegistrationForm() {
           </label>
         </div>
         <br /><br />
-        <label htmlFor="country">Country</label>
+        <label id="country">Country</label>
         <br /><br />
         <select
           id="country"
@@ -146,7 +147,7 @@ function RegistrationForm() {
         <div>
           {skillsList.map((skill) => (
             <label key={skill}>
-              <input
+              <input className="skills"
                 type="checkbox"
                 name="skills"
                 value={skill}
@@ -164,6 +165,7 @@ function RegistrationForm() {
         <textarea placeholder="Tell something about yourself..."
           id="bio"
           name="bio"
+          rows={4}
           value={formData.bio}
           onChange={handleChange}
           maxLength={300}
@@ -172,7 +174,7 @@ function RegistrationForm() {
 
         <button type="submit">Register</button>
       </form>
-    </div>
+   </div>
 
     
   );
