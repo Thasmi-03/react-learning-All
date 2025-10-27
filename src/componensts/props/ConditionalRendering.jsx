@@ -11,7 +11,7 @@ function ConditionalRendering({isActive=true,status}) {
 }
 const style={
   active:{
-    backgroundColor:"red",
+    backgroundColor:"blue",
     display:"inline",
     padding:"5px 10px"
     // borderRadius:"50%"
