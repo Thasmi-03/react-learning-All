@@ -1,9 +1,9 @@
 import React from 'react'
+import FetchData from '../componensts/axios/FetchData'
 
 function Axios() {
   return (
-    <div>Axios</div>
-  )
+<FetchData />  )
 }
 
 export default Axios
