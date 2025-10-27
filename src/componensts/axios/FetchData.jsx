@@ -45,8 +45,14 @@ const getusers =async() =>{
             <td>{user.name}</td>
             <td>{user.email}</td>
             <td>{user.isActive ? "yes":"no"}</td>
-            <td>{user.createdAt
-                }</td>
+            <td>   {new Date(user.createdAt).toLocaleString("en-US", {
+                  day: "2-digit",
+                  month: "short",
+                  year: "numeric",
+                  hour: "2-digit",
+                  minute: "2-digit",
+                })}
+              </td>
             <td>{user.updatedAt}</td>
           </tr>
             ))} 
