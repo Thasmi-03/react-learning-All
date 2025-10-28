@@ -40,7 +40,7 @@ function PostData() {
         />
         <br />
         <label htmlFor='email'>Email:</label>
-        <br />
+        <br/>
         <input
           type="email"
           id="email"
