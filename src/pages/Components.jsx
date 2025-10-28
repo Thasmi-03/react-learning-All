@@ -2,7 +2,8 @@ import React from 'react'
 
 function Components() {
   return (
-    <div className=''>Components</div>
+      <div className="content-container ">
+Components</div>
   )
 }
 

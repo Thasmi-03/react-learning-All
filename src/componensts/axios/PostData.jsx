@@ -28,7 +28,7 @@ function PostData() {
   return (
     <div>
       <form onSubmit={handleSubmit}>
-        <label >Full Name:</label>
+        <label  htmlFor='name'>Full Name:</label>
         <br />
         <input
           type="text"
@@ -39,7 +39,7 @@ function PostData() {
           required
         />
         <br />
-        <label >Email:</label>
+        <label htmlFor='email'>Email:</label>
         <br />
         <input
           type="email"
